@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "betascoreBP"]
+	path = betascoreBP
+	url = https://github.com/nma-nma-nma/betascorebp
